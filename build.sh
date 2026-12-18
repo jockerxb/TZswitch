@@ -23,8 +23,7 @@ else
 fi
 /bin/cp Info.plist "$APP/Contents/Info.plist"
 ICON_FILE=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIconFile' Info.plist)
-/usr/bin/python3 build-icon.py
-/bin/cp "$BUILD/$ICON_FILE" "$APP/Contents/Resources/$ICON_FILE"
+/bin/cp Assets/TZswitch.icns "$APP/Contents/Resources/$ICON_FILE"
 /usr/bin/codesign --force --deep --sign - "$APP"
 /usr/bin/codesign --verify --deep --strict "$APP"
 /usr/bin/touch "$APP"

@@ -9,8 +9,8 @@
 ## English
 
 **Switch your system time zone. Keep local time in sight.**
-<img width="460" height="579" alt="image" src="https://github.com/user-attachments/assets/cc1b12f3-6ab9-4c3b-9b8c-93a328c3a879" />
 
+<img src="docs/images/tzswitch-app-en.png" width="460" alt="TZswitch with Los Angeles as the system time zone and Beijing / Shanghai as the backup time zone">
 
 ### When to use TZswitch
 
@@ -46,7 +46,7 @@ cd TZswitch
 ./package.sh               # build + test + release ZIP and SHA256SUMS.txt
 ```
 
-For a faster local build, use `./build.sh arm64` or `./build.sh x86_64`. Sources use Swift, SwiftUI, and AppKit. The icon tool uses Python 3's standard library and native CoreGraphics. An Intel build can be cross-compiled on Apple Silicon; running it requires a compatible Mac or Rosetta.
+For a faster local build, use `./build.sh arm64` or `./build.sh x86_64`. Sources use Swift, SwiftUI, and AppKit. The build copies the supplied ICNS from `Assets/TZswitch.icns`. An Intel build can be cross-compiled on Apple Silicon; running it requires a compatible Mac or Rosetta.
 
 For a native menu-bar placement check in a logged-in macOS desktop session, run `./test.sh --native-status-item`.
 
@@ -92,7 +92,7 @@ If TZswitch helps you, please give it a [Star ⭐](https://github.com/jockerxb/T
 
 **时区随手切，本地时间随时看。**
 
-<img width="460" height="579" alt="image" src="https://github.com/user-attachments/assets/680dcf28-15b0-49c7-be17-a64afaca31b5" />
+<img src="docs/images/tzswitch-app.png" width="460" alt="TZswitch 界面，系统时区为洛杉矶，备用时区为北京 / 上海">
 
 ### 应用场景
 
@@ -128,7 +128,7 @@ cd TZswitch
 ./package.sh               # 构建、测试、生成 ZIP 和 SHA256 校验文件
 ```
 
-本机构建可用 `./build.sh arm64` 或 `./build.sh x86_64` 缩短时间。源码使用 Swift、SwiftUI 与 AppKit；图标工具仅使用 Python 3 标准库及原生 CoreGraphics。
+本机构建可用 `./build.sh arm64` 或 `./build.sh x86_64` 缩短时间。源码使用 Swift、SwiftUI 与 AppKit；构建时直接使用 `Assets/TZswitch.icns`。
 
 在已登录的 macOS 桌面环境中，可运行 `./test.sh --native-status-item`，检查备用时间连续开关和菜单项重建后的实际位置。
 

@@ -36,5 +36,4 @@ if /usr/bin/osacompile -o "$BUILD/standard-additions-probe.scpt" -e 'do shell sc
 else
     print 'SKIP Standard Additions unavailable in this sandbox. The App also checks compilation before authorization.'
 fi
-/usr/bin/python3 build-icon.py
 /usr/bin/python3 Tests/icon-dimensions.py
